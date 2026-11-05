@@ -1,0 +1,15 @@
+# 비밀 정보 (와이파이 비밀번호, API 키)
+secrets.h
+*.env
+
+# PlatformIO / Arduino 빌드 결과
+.pio/
+build/
+*.bin
+*.elf
+
+# 에디터·OS
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
