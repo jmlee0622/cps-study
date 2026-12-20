@@ -1,8 +1,5 @@
 # Week 2 - LED 회로와 GPIO Blink
 
-ESP32 GPIO(D4)로 외부 LED를 1초 간격으로 깜빡인다.
-
-![blink](../../images/week02/blink_3.gif)
 
 ## 회로
 D4 → 220Ω → LED(+) → LED(−) → GND

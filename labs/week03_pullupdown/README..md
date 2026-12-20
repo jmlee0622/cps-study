@@ -1,11 +1,5 @@
 # Week 3 - 스위치 입력과 풀업·풀다운 저항
 
-ESP32 GPIO(D18)로 스위치 입력을 읽고, 플로팅·풀다운·풀업 상태를 비교한다.
-
-| 풀다운 | 풀업 |
-|---|---|
-| ![pulldown](../../images/week03/pulldown.gif) | ![pullup](../../images/week03/pullup.gif) |
-
 ## 회로
 - 풀다운: 3.3V → 스위치 → D18, D18 → 10kΩ → GND
 - 풀업: 3.3V → 10kΩ → D18, D18 → 스위치 → GND

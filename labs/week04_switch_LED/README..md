@@ -1,11 +1,5 @@
 # Week 4 - 스위치로 LED 토글과 채터링
 
-ESP32 GPIO(D18)로 스위치를 읽고, D4로 LED를 토글한다. 디바운싱 없이 토글할 때 생기는 채터링을 확인하고 코드로 해결한다.
-
-| 1단계: 누르는 동안만 켜기 | 2·3단계: 한 번 누르면 토글 |
-|---|---|
-| ![step1](../../images/week04/step1_hold.gif) | ![toggle](../../images/week04/step2_toggle.gif) |
-
 ## 회로
 - 스위치: D18 → 스위치 → GND (내부 풀업 `INPUT_PULLUP`, 외부 저항 없음)
 - LED: D4 → 220Ω → LED(+) → LED(−) → GND
